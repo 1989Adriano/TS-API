@@ -45,6 +45,7 @@ async function deleteCustomer(req: Request, res: Response, next: NextFunction) {
   else res.sendStatus(404);
 }
 
+
 export default {
   getCustomer,
   getCustomers,
